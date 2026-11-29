@@ -515,6 +515,12 @@
         "percent": 100,
         "date": "2026-11-22",
         "video": ""
+      },
+      {
+        "playerId": "5",
+        "percent": 100,
+        "date": "2026-11-29",
+        "video": ""
       }
     ],
     "creators": [
@@ -572,6 +578,24 @@
         "playerId": "1",
         "percent": 100,
         "date": "2026-11-22",
+        "video": ""
+      },
+      {
+        "playerId": "3",
+        "percent": 100,
+        "date": "2026-11-29",
+        "video": ""
+      },
+      {
+        "playerId": "5",
+        "percent": 100,
+        "date": "2026-11-29",
+        "video": ""
+      },
+      {
+        "playerId": "9",
+        "percent": 100,
+        "date": "2026-11-29",
         "video": ""
       }
     ],
