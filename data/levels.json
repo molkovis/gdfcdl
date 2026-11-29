@@ -688,6 +688,12 @@
         "percent": 100,
         "date": "2026-11-22",
         "video": ""
+      },
+      {
+        "playerId": "4",
+        "percent": 100,
+        "date": "2026-11-29",
+        "video": ""
       }
     ],
     "creators": [
@@ -839,6 +845,12 @@
         "playerId": "6",
         "percent": 100,
         "date": "2026-11-22",
+        "video": ""
+      },
+      {
+        "playerId": "9",
+        "percent": 100,
+        "date": "2026-11-29",
         "video": ""
       }
     ],
